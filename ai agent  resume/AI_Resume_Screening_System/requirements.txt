@@ -1,0 +1,6 @@
+
+Flask
+gunicorn
+pypdf
+python-docx
+Werkzeug
